@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Maison Or — Luxury Ecommerce Template</title>
+  <meta name="description" content="A lightweight, static luxury ecommerce template. Apple-level minimal UI, smooth animations, fully responsive.">
+  <meta name="theme-color" content="#c9a96e">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Countdown bar -->
+  <div class="countdown" id="countdown">
+    <span class="gold">Founders' Edition</span> · Enjoy 10% off · Ends in
+    <span class="gold" id="countdown-time" style="font-weight:600">00:00:00</span>
+    <button class="close" id="countdown-close" aria-label="Dismiss">✕</button>
+  </div>
+
+  <!-- Nav -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">Maison Or<span class="dot">.</span></a>
+      <nav class="nav-links" id="nav-links">
+        <a href="#shop">Shop</a>
+        <a href="#story">Atelier</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="cart-btn" data-open-cart aria-label="Open bag">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 7h12l-1.5 12.5a2 2 0 0 1-2 1.5h-5a2 2 0 0 1-2-1.5L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+          <span class="cart-count" style="display:none">0</span>
+        </button>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-orb"></div>
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow">Florence · Est. 1962</span>
+        <h1 class="display reveal">Quiet luxury,<br><span class="accent">crafted slowly.</span></h1>
+        <p class="lead reveal">Hand-finished leather goods, timepieces, and fragrance — made by a single artisan, numbered, and built to outlive trends.</p>
+        <div class="hero-cta reveal">
+          <a href="#shop" class="btn btn-gold">Discover the edit</a>
+          <a href="#story" class="btn btn-ghost">Our atelier</a>
+        </div>
+        <div class="hero-meta reveal">
+          <div><strong>62</strong>Years of craft</div>
+          <div><strong>10K+</strong>Patrons worldwide</div>
+          <div><strong>∞</strong>Lifetime guarantee</div>
+        </div>
+      </div>
+      <div class="hero-visual reveal">
+        <img src="assets/hero-product.png" alt="Featured leather bag">
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust -->
+  <section class="trust">
+    <div class="container trust-grid">
+      <div class="trust-item"><span class="check">✓</span>Secure checkout</div>
+      <div class="trust-item"><span class="check">✓</span>Premium quality</div>
+      <div class="trust-item"><span class="check">✓</span>Fast worldwide delivery</div>
+      <div class="trust-item"><span class="check">✓</span>Trusted by 10,000+ patrons</div>
+    </div>
+  </section>
+
+  <!-- Shop -->
+  <section class="section" id="shop">
+    <div class="container">
+      <div class="section-head reveal">
+        <div>
+          <span class="eyebrow">The Edit</span>
+          <h2>Objects of permanence</h2>
+          <p class="lead muted">Each piece is hand-finished, numbered, and made to last a lifetime.</p>
+        </div>
+      </div>
+      <div class="product-grid" id="product-grid"></div>
+    </div>
+  </section>
+
+  <!-- Categories -->
+  <section class="section categories" id="categories">
+    <div class="container">
+      <div class="section-head reveal">
+        <div>
+          <span class="eyebrow">Shop by category</span>
+          <h2>Curated collections</h2>
+        </div>
+      </div>
+      <div class="cat-grid">
+        <a href="#shop" class="cat-card reveal" style="background-image:url(assets/product-bag.jpg)">
+          <div class="cat-overlay"></div>
+          <div class="cat-info"><span class="eyebrow" style="color:#fff">Leather</span><h3>Bags &amp; Accessories</h3></div>
+        </a>
+        <a href="#shop" class="cat-card reveal" style="background-image:url(assets/product-watch.jpg)">
+          <div class="cat-overlay"></div>
+          <div class="cat-info"><span class="eyebrow" style="color:#fff">Timekeeping</span><h3>Watches</h3></div>
+        </a>
+        <a href="#shop" class="cat-card reveal" style="background-image:url(assets/product-perfume.jpg)">
+          <div class="cat-overlay"></div>
+          <div class="cat-info"><span class="eyebrow" style="color:#fff">Scent</span><h3>Fragrance</h3></div>
+        </a>
+        <a href="#shop" class="cat-card reveal" style="background-image:url(assets/product-shoes.jpg)">
+          <div class="cat-overlay"></div>
+          <div class="cat-info"><span class="eyebrow" style="color:#fff">Footwear</span><h3>Shoes</h3></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Offers banner -->
+  <section class="offers reveal">
+    <div class="container offers-inner">
+      <div>
+        <span class="eyebrow" style="color:var(--gold)">Founders' Edition</span>
+        <h2 class="display offers-title">Enjoy 10% off your first order.</h2>
+        <p class="muted" style="margin-top:14px;max-width:520px">Complimentary worldwide shipping and lifetime guarantee included on every piece.</p>
+        <a href="#shop" class="btn btn-gold" style="margin-top:24px">Shop the offer</a>
+      </div>
+      <div class="offers-badge">
+        <div class="ring"><span>10%</span><small>OFF</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Story -->
+  <section class="section" id="story" style="background:var(--cream)">
+    <div class="container" style="display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center">
+      <div class="reveal">
+        <span class="eyebrow">The Atelier</span>
+        <h2 class="display" style="font-size:clamp(1.8rem,4vw,3rem);margin-top:12px;line-height:1.1">Slow craft, in a city built for it.</h2>
+        <p class="muted" style="margin-top:20px;line-height:1.8">Every Maison Or piece is finished by hand in our Florence workshop — the same square mile where Italian leatherwork was born. We work in small batches, with no shortcuts, and we sign every object we make.</p>
+      </div>
+      <div class="reveal" style="aspect-ratio:4/5;border-radius:var(--radius);overflow:hidden;background:#fff">
+        <img src="assets/hero.jpg" alt="Atelier" style="width:100%;height:100%;object-fit:cover">
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section class="section" id="reviews">
+    <div class="container">
+      <div class="section-head reveal">
+        <div>
+          <span class="eyebrow">In their words</span>
+          <h2>Voices of our patrons</h2>
+        </div>
+      </div>
+      <div class="product-grid" style="grid-template-columns:repeat(3,1fr)">
+        <div class="reveal" style="padding:32px;background:var(--cream);border-radius:var(--radius)">
+          <div class="stars"><span class="s">★★★★★</span></div>
+          <p style="margin-top:16px;font-family:'Cormorant Garamond',serif;font-size:20px;line-height:1.5">"The bag is heavier, softer, and more alive than anything I've owned."</p>
+          <p class="muted" style="margin-top:14px;font-size:13px">— Sofia M., Milan</p>
+        </div>
+        <div class="reveal" style="padding:32px;background:var(--cream);border-radius:var(--radius)">
+          <div class="stars"><span class="s">★★★★★</span></div>
+          <p style="margin-top:16px;font-family:'Cormorant Garamond',serif;font-size:20px;line-height:1.5">"Finally, a watch that whispers instead of shouts. Exquisite."</p>
+          <p class="muted" style="margin-top:14px;font-size:13px">— James R., London</p>
+        </div>
+        <div class="reveal" style="padding:32px;background:var(--cream);border-radius:var(--radius)">
+          <div class="stars"><span class="s">★★★★★</span></div>
+          <p style="margin-top:16px;font-family:'Cormorant Garamond',serif;font-size:20px;line-height:1.5">"Ombra No. 7 is the most quietly beautiful fragrance I've worn."</p>
+          <p class="muted" style="margin-top:14px;font-size:13px">— Aiko T., Tokyo</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta reveal">
+    <div class="container cta-inner">
+      <span class="eyebrow" style="color:var(--gold)">Join the Maison</span>
+      <h2 class="display cta-title">Objects you'll keep<br>for decades — not seasons.</h2>
+      <p class="muted" style="margin-top:16px;max-width:560px;margin-left:auto;margin-right:auto">Discover hand-finished pieces, made slowly in Florence and built to last a lifetime.</p>
+      <div class="cta-actions">
+        <a href="#shop" class="btn btn-gold">Explore the edit</a>
+        <a href="#story" class="btn btn-ghost btn-ghost-light">Visit the atelier</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer" id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4 style="font-size:24px">Maison Or<span style="color:var(--gold)">.</span></h4>
+          <p style="margin-top:14px;font-size:13px;line-height:1.7">Hand-finished objects of permanence, made slowly in our Florence atelier since 1962.</p>
+          <div class="socials" style="margin-top:24px">
+            <a href="#" aria-label="Instagram"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+            <a href="#" aria-label="Twitter"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M22 5.8a8.5 8.5 0 0 1-2.4.7 4.2 4.2 0 0 0 1.8-2.3 8.4 8.4 0 0 1-2.6 1A4.2 4.2 0 0 0 11.5 9 12 12 0 0 1 3 4.1a4.2 4.2 0 0 0 1.3 5.6 4.1 4.1 0 0 1-1.9-.5v.1a4.2 4.2 0 0 0 3.4 4.1 4.2 4.2 0 0 1-1.9.1 4.2 4.2 0 0 0 3.9 2.9A8.5 8.5 0 0 1 2 18.3 12 12 0 0 0 8.5 20c7.8 0 12-6.5 12-12.1v-.6A8.6 8.6 0 0 0 22 5.8z"/></svg></a>
+            <a href="#" aria-label="Pinterest"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.6 19.3c-.1-.8-.2-2 0-2.9.2-.8 1.2-5.1 1.2-5.1s-.3-.6-.3-1.5c0-1.4.8-2.4 1.8-2.4.9 0 1.3.6 1.3 1.4 0 .9-.5 2.2-.8 3.4-.2.9.5 1.7 1.4 1.7 1.7 0 3-1.8 3-4.4 0-2.3-1.6-3.9-4-3.9-2.7 0-4.3 2-4.3 4.2 0 .8.3 1.7.7 2.2.1.1.1.2.1.3l-.3 1.1c0 .2-.2.2-.3.1-1.2-.6-2-2.4-2-3.8 0-3.1 2.2-5.9 6.4-5.9 3.4 0 6 2.4 6 5.6 0 3.3-2.1 6-5 6-1 0-2-.5-2.3-1.1l-.6 2.4c-.2.9-.8 2-1.2 2.7A10 10 0 1 0 12 2z"/></svg></a>
+          </div>
+        </div>
+        <div>
+          <h4>Shop</h4>
+          <ul>
+            <li><a href="#shop">Leather goods</a></li>
+            <li><a href="#shop">Timepieces</a></li>
+            <li><a href="#shop">Fragrance</a></li>
+            <li><a href="#shop">Footwear</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Maison</h4>
+          <ul>
+            <li><a href="#story">Our atelier</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#">Care guide</a></li>
+            <li><a href="#">Lifetime guarantee</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Stay close</h4>
+          <p style="font-size:13px;line-height:1.7">Quiet letters from the atelier. No noise, ever.</p>
+          <form class="newsletter" id="newsletter">
+            <input type="email" placeholder="Your email" required>
+            <button type="submit">Join</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© Maison Or — Luxury Ecommerce Template. Demo only.</span>
+        <span>Made with care.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart drawer -->
+  <div class="cart-overlay" id="cart-overlay"></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping bag">
+    <div class="cart-head">
+      <h3>Your bag</h3>
+      <button data-close-cart aria-label="Close" style="font-size:20px;color:var(--muted)">✕</button>
+    </div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="cart-foot">
+      <div class="cart-total"><span>Subtotal</span><strong id="cart-total">$0</strong></div>
+      <button class="btn btn-gold" id="cart-checkout">Checkout · Demo</button>
+    </div>
+  </aside>
+
+  <!-- Floating buy now -->
+  <button class="btn btn-gold floating-buy" id="floating-buy">Buy now</button>
+
+  <!-- Live notification -->
+  <div class="notif" id="notif"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
